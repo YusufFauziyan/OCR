@@ -1,0 +1,17 @@
+# FastAPI and server
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# OCR and image processing
+easyocr==1.7.1
+opencv-python==4.9.0.80
+Pillow==10.2.0
+numpy==1.26.3
+
+# Deep learning (required by EasyOCR)
+torch==2.1.2
+torchvision==0.16.2
+
+# Additional utilities
+python-dotenv==1.0.0
