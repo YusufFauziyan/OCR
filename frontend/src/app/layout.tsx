@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   title: 'OCR Text Extractor',
   description: 'AI-powered OCR application for extracting text from images',
   keywords: ['OCR', 'text extraction', 'image to text', 'AI', 'machine learning'],
+  icons: {
+    icon: '/favicon.ico',
+  },
 };
 
 export default function RootLayout({

@@ -12,8 +12,6 @@ const API_BASE_URL = process.env.OCR_API_URL || "http://localhost:8000";
  * This runs on the server only
  */
 export async function performOCR(formData: FormData): Promise<OCRResponse> {
-  console.log(formData);
-
   try {
     const response = await fetch(`${API_BASE_URL}/api/ocr`, {
       method: "POST",

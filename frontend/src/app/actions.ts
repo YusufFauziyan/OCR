@@ -30,7 +30,9 @@ export async function processOCRAction(
     }
 
     // Call OCR API
-    const ocrResult = await performOCR(formData);
+    let formDataBody = new FormData();
+    formDataBody.append("file", file);
+    const ocrResult = await performOCR(formDataBody);
 
     // Return success state
     return {

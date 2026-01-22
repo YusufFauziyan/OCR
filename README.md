@@ -88,8 +88,11 @@ npm run dev
 - ✅ Image preview
 - ✅ File validation
 - ✅ Processing time display
-- ✅ Copy to clipboard
+- ✅ Enhanced copy to clipboard with visual feedback
+- ✅ Text translation (10+ languages)
+- ✅ Copy translated text
 - ✅ Responsive design
+- ✅ Real-time translation using Google Translate API
 
 ## 🛠️ Tech Stack
 
@@ -124,7 +127,9 @@ npm run dev
 2. Open http://localhost:3000
 3. Upload an image (JPG, PNG)
 4. View extracted text and processing time
-5. Copy text to clipboard
+5. Copy text to clipboard with visual feedback
+6. Select target language and translate the extracted text
+7. Copy translated text if needed
 
 ## 🚢 Deployment
 

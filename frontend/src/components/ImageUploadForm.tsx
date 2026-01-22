@@ -75,8 +75,6 @@ export default function ImageUploadForm() {
   const [clientError, setClientError] = useState<string | null>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-  console.log(state);
-
   /**
    * Handle file selection with client-side validation and preview
    */
